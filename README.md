@@ -3,7 +3,7 @@
 A C program that generates programming quotes and jokes.
 
 ## Contributors
-- `initiator`: BAKOURI Keîla CS1
+- `initiator`: BAKOURI Keïla CS1
 - `contributor-1`: COMPAORE Malkhia CS1
 - `contributor-2`: BEN-MEHNNI Yasmine CS1 
 - `contributor-3`: BAKOURI Keïla CS1 
